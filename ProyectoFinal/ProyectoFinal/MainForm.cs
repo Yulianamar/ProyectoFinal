@@ -29,5 +29,11 @@ namespace ProyectoFinal
 			// TODO: Add constructor code after the InitializeComponent() call.
 			//
 		}
+		
+		void BtnIngresarClick(object sender, EventArgs e)
+		{
+			Contenedor f = new Contenedor();
+			f.Show();
+		}
 	}
 }

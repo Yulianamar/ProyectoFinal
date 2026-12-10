@@ -114,5 +114,11 @@ namespace ProyectoFinal
 		private System.Windows.Forms.ToolStripButton tolAcercaDe;
 		private System.Windows.Forms.ToolStripButton TolGestion;
 		private System.Windows.Forms.ToolStrip toolStrip1;
+		
+		void TolGestionClick(object sender, System.EventArgs e)
+		{
+			Gestion n = new Gestion();
+			n.Show();
+		}
 	}
 }

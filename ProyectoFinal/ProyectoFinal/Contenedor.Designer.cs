@@ -54,7 +54,7 @@ namespace ProyectoFinal
 									this.tolSalir});
 			this.toolStrip1.Location = new System.Drawing.Point(0, 0);
 			this.toolStrip1.Name = "toolStrip1";
-			this.toolStrip1.Size = new System.Drawing.Size(616, 32);
+			this.toolStrip1.Size = new System.Drawing.Size(411, 25);
 			this.toolStrip1.TabIndex = 0;
 			this.toolStrip1.Text = "Salir ";
 			// 
@@ -63,15 +63,16 @@ namespace ProyectoFinal
 			this.TolGestion.Image = ((System.Drawing.Image)(resources.GetObject("TolGestion.Image")));
 			this.TolGestion.ImageTransparentColor = System.Drawing.Color.Magenta;
 			this.TolGestion.Name = "TolGestion";
-			this.TolGestion.Size = new System.Drawing.Size(92, 29);
+			this.TolGestion.Size = new System.Drawing.Size(67, 22);
 			this.TolGestion.Text = "Gestión";
+			this.TolGestion.Click += new System.EventHandler(this.TolGestionClick);
 			// 
 			// tolAcercaDe
 			// 
 			this.tolAcercaDe.Image = ((System.Drawing.Image)(resources.GetObject("tolAcercaDe.Image")));
 			this.tolAcercaDe.ImageTransparentColor = System.Drawing.Color.Magenta;
 			this.tolAcercaDe.Name = "tolAcercaDe";
-			this.tolAcercaDe.Size = new System.Drawing.Size(109, 29);
+			this.tolAcercaDe.Size = new System.Drawing.Size(79, 22);
 			this.tolAcercaDe.Text = "Acerca de";
 			this.tolAcercaDe.Click += new System.EventHandler(this.TolAcercaDeClick);
 			// 
@@ -80,7 +81,7 @@ namespace ProyectoFinal
 			this.tolCerrarSesion.Image = ((System.Drawing.Image)(resources.GetObject("tolCerrarSesion.Image")));
 			this.tolCerrarSesion.ImageTransparentColor = System.Drawing.Color.Magenta;
 			this.tolCerrarSesion.Name = "tolCerrarSesion";
-			this.tolCerrarSesion.Size = new System.Drawing.Size(134, 29);
+			this.tolCerrarSesion.Size = new System.Drawing.Size(95, 22);
 			this.tolCerrarSesion.Text = "Cerrar sesión";
 			this.tolCerrarSesion.Click += new System.EventHandler(this.TolCerrarSesionClick);
 			// 
@@ -89,16 +90,18 @@ namespace ProyectoFinal
 			this.tolSalir.Image = ((System.Drawing.Image)(resources.GetObject("tolSalir.Image")));
 			this.tolSalir.ImageTransparentColor = System.Drawing.Color.Magenta;
 			this.tolSalir.Name = "tolSalir";
-			this.tolSalir.Size = new System.Drawing.Size(65, 29);
+			this.tolSalir.Size = new System.Drawing.Size(49, 22);
 			this.tolSalir.Text = "Salir";
 			this.tolSalir.Click += new System.EventHandler(this.TolSalirClick);
 			// 
 			// Contenedor
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(616, 552);
+			this.ClientSize = new System.Drawing.Size(411, 359);
 			this.Controls.Add(this.toolStrip1);
+			this.IsMdiContainer = true;
+			this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
 			this.Name = "Contenedor";
 			this.Text = "Contenedor";
 			this.toolStrip1.ResumeLayout(false);

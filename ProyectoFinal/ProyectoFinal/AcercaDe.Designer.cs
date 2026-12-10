@@ -55,97 +55,109 @@ namespace ProyectoFinal
 			// 
 			// label1
 			// 
-			this.label1.Location = new System.Drawing.Point(12, 18);
+			this.label1.Location = new System.Drawing.Point(8, 12);
+			this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.label1.Name = "label1";
-			this.label1.Size = new System.Drawing.Size(100, 23);
+			this.label1.Size = new System.Drawing.Size(67, 15);
 			this.label1.TabIndex = 0;
 			this.label1.Text = "Nombre:";
 			// 
 			// label2
 			// 
-			this.label2.Location = new System.Drawing.Point(93, 18);
+			this.label2.Location = new System.Drawing.Point(62, 12);
+			this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.label2.Name = "label2";
-			this.label2.Size = new System.Drawing.Size(204, 23);
+			this.label2.Size = new System.Drawing.Size(136, 15);
 			this.label2.TabIndex = 1;
 			this.label2.Text = "Proyecto Final ";
 			// 
 			// label3
 			// 
-			this.label3.Location = new System.Drawing.Point(12, 57);
+			this.label3.Location = new System.Drawing.Point(8, 37);
+			this.label3.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.label3.Name = "label3";
-			this.label3.Size = new System.Drawing.Size(100, 23);
+			this.label3.Size = new System.Drawing.Size(67, 15);
 			this.label3.TabIndex = 2;
 			this.label3.Text = "Submodulo:  ";
 			// 
 			// label4
 			// 
-			this.label4.Location = new System.Drawing.Point(132, 57);
+			this.label4.Location = new System.Drawing.Point(88, 37);
+			this.label4.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.label4.Name = "label4";
-			this.label4.Size = new System.Drawing.Size(100, 23);
+			this.label4.Size = new System.Drawing.Size(67, 15);
 			this.label4.TabIndex = 3;
 			this.label4.Text = "Tienda";
 			// 
 			// label5
 			// 
-			this.label5.Location = new System.Drawing.Point(13, 93);
+			this.label5.Location = new System.Drawing.Point(9, 60);
+			this.label5.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.label5.Name = "label5";
-			this.label5.Size = new System.Drawing.Size(100, 23);
+			this.label5.Size = new System.Drawing.Size(67, 15);
 			this.label5.TabIndex = 4;
 			this.label5.Text = "Version: ";
 			// 
 			// label6
 			// 
-			this.label6.Location = new System.Drawing.Point(120, 93);
+			this.label6.Location = new System.Drawing.Point(80, 60);
+			this.label6.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.label6.Name = "label6";
-			this.label6.Size = new System.Drawing.Size(177, 23);
+			this.label6.Size = new System.Drawing.Size(118, 15);
 			this.label6.TabIndex = 5;
 			this.label6.Text = "1.0";
 			// 
 			// label7
 			// 
-			this.label7.Location = new System.Drawing.Point(13, 243);
+			this.label7.Location = new System.Drawing.Point(9, 158);
+			this.label7.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.label7.Name = "label7";
-			this.label7.Size = new System.Drawing.Size(100, 23);
+			this.label7.Size = new System.Drawing.Size(67, 15);
 			this.label7.TabIndex = 7;
 			this.label7.Text = "Integrantes:";
 			// 
 			// label8
 			// 
-			this.label8.Location = new System.Drawing.Point(13, 278);
+			this.label8.Location = new System.Drawing.Point(9, 181);
+			this.label8.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.label8.Name = "label8";
-			this.label8.Size = new System.Drawing.Size(219, 28);
+			this.label8.Size = new System.Drawing.Size(146, 18);
 			this.label8.TabIndex = 8;
 			this.label8.Text = "Guzmá Gordillo Yareli Denise";
 			// 
 			// label9
 			// 
-			this.label9.Location = new System.Drawing.Point(13, 306);
+			this.label9.Location = new System.Drawing.Point(9, 199);
+			this.label9.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.label9.Name = "label9";
-			this.label9.Size = new System.Drawing.Size(219, 23);
+			this.label9.Size = new System.Drawing.Size(146, 15);
 			this.label9.TabIndex = 9;
 			this.label9.Text = "Martínes  López Yiliana";
 			// 
 			// label10
 			// 
-			this.label10.Location = new System.Drawing.Point(13, 329);
+			this.label10.Location = new System.Drawing.Point(9, 214);
+			this.label10.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.label10.Name = "label10";
-			this.label10.Size = new System.Drawing.Size(196, 23);
+			this.label10.Size = new System.Drawing.Size(131, 15);
 			this.label10.TabIndex = 10;
 			this.label10.Text = "Mexicano Hortado Noemi Guanalupe ";
 			// 
 			// label11
 			// 
-			this.label11.Location = new System.Drawing.Point(13, 352);
+			this.label11.Location = new System.Drawing.Point(9, 229);
+			this.label11.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.label11.Name = "label11";
-			this.label11.Size = new System.Drawing.Size(219, 23);
+			this.label11.Size = new System.Drawing.Size(146, 15);
 			this.label11.TabIndex = 11;
 			this.label11.Text = "Rivera Zavala Carlos Daniel ";
 			// 
 			// label12
 			// 
-			this.label12.Location = new System.Drawing.Point(13, 133);
+			this.label12.Location = new System.Drawing.Point(9, 86);
+			this.label12.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.label12.Name = "label12";
-			this.label12.Size = new System.Drawing.Size(162, 23);
+			this.label12.Size = new System.Drawing.Size(108, 15);
 			this.label12.TabIndex = 12;
 			this.label12.Text = "Intitusión: Cbtis 217";
 			// 
@@ -161,7 +173,7 @@ namespace ProyectoFinal
 			// 
 			// AcercaDe
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(224)))), ((int)(((byte)(192)))));
 			this.ClientSize = new System.Drawing.Size(640, 384);
@@ -178,6 +190,7 @@ namespace ProyectoFinal
 			this.Controls.Add(this.label3);
 			this.Controls.Add(this.label2);
 			this.Controls.Add(this.label1);
+			this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
 			this.Name = "AcercaDe";
 			this.Text = "AcercaDe";
 			((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();

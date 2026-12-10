@@ -122,6 +122,7 @@ namespace ProyectoFinal
 			this.btnAgregar.TabIndex = 8;
 			this.btnAgregar.Text = "Agregar";
 			this.btnAgregar.UseVisualStyleBackColor = true;
+			this.btnAgregar.Click += new System.EventHandler(this.BtnAgregarClick);
 			// 
 			// btnModificar
 			// 
@@ -131,6 +132,7 @@ namespace ProyectoFinal
 			this.btnModificar.TabIndex = 9;
 			this.btnModificar.Text = "Modificar";
 			this.btnModificar.UseVisualStyleBackColor = true;
+			this.btnModificar.Click += new System.EventHandler(this.BtnModificarClick);
 			// 
 			// btnEliminar
 			// 
@@ -140,6 +142,7 @@ namespace ProyectoFinal
 			this.btnEliminar.TabIndex = 10;
 			this.btnEliminar.Text = "Eiminar";
 			this.btnEliminar.UseVisualStyleBackColor = true;
+			this.btnEliminar.Click += new System.EventHandler(this.BtnEliminarClick);
 			// 
 			// btnLimpiar
 			// 
@@ -149,6 +152,7 @@ namespace ProyectoFinal
 			this.btnLimpiar.TabIndex = 11;
 			this.btnLimpiar.Text = "Limpiar";
 			this.btnLimpiar.UseVisualStyleBackColor = true;
+			this.btnLimpiar.Click += new System.EventHandler(this.BtnLimpiarClick);
 			// 
 			// dgvAlumnos
 			// 
@@ -157,6 +161,7 @@ namespace ProyectoFinal
 			this.dgvAlumnos.Name = "dgvAlumnos";
 			this.dgvAlumnos.Size = new System.Drawing.Size(585, 150);
 			this.dgvAlumnos.TabIndex = 12;
+			this.dgvAlumnos.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.DgvAlumnosCellContentClick);
 			// 
 			// lblContraseña
 			// 

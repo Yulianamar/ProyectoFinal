@@ -83,6 +83,7 @@ namespace ProyectoFinal
 			this.tolCerrarSesion.Name = "tolCerrarSesion";
 			this.tolCerrarSesion.Size = new System.Drawing.Size(95, 22);
 			this.tolCerrarSesion.Text = "Cerrar sesión";
+			this.tolCerrarSesion.Click += new System.EventHandler(this.TolCerrarSesionClick);
 			// 
 			// tolSalir
 			// 

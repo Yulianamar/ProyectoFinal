@@ -40,10 +40,11 @@ namespace ProyectoFinal
 			hijo.Show();
 		}
 		
-		void TolGestionClick(object sender, EventArgs e)
+		void TolCerrarSesionClick(object sender, EventArgs e)
 		{
-			Gestion f = new Gestion();
-			f.Show();
+			MainForm principal = new MainForm();
+			principal.Show();
+			this.Close();
 		}
 	}
 }

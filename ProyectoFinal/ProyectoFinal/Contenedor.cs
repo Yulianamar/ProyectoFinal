@@ -39,5 +39,12 @@ namespace ProyectoFinal
 			AcercaDe hijo = new AcercaDe();
 			hijo.Show();
 		}
+		
+		void TolCerrarSesionClick(object sender, EventArgs e)
+		{
+			MainForm principal = new MainForm();
+			principal.Show();
+			this.Close();
+		}
 	}
 }

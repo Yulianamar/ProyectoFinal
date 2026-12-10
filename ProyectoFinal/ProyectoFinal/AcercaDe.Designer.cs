@@ -1,0 +1,183 @@
+﻿/*
+ * Creado por SharpDevelop.
+ * Usuario: guzma
+ * Fecha: 09/12/2026
+ * Hora: 06:07 p. m.
+ * 
+ * Para cambiar esta plantilla use Herramientas | Opciones | Codificación | Editar Encabezados Estándar
+ */
+namespace ProyectoFinal
+{
+	partial class AcercaDe
+	{
+		/// <summary>
+		/// Designer variable used to keep track of non-visual components.
+		/// </summary>
+		private System.ComponentModel.IContainer components = null;
+		
+		/// <summary>
+		/// Disposes resources used by the form.
+		/// </summary>
+		/// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+		protected override void Dispose(bool disposing)
+		{
+			if (disposing) {
+				if (components != null) {
+					components.Dispose();
+				}
+			}
+			base.Dispose(disposing);
+		}
+		
+		/// <summary>
+		/// This method is required for Windows Forms designer support.
+		/// Do not change the method contents inside the source code editor. The Forms designer might
+		/// not be able to load this method if it was changed manually.
+		/// </summary>
+		private void InitializeComponent()
+		{
+			this.label1 = new System.Windows.Forms.Label();
+			this.label2 = new System.Windows.Forms.Label();
+			this.label3 = new System.Windows.Forms.Label();
+			this.label4 = new System.Windows.Forms.Label();
+			this.label5 = new System.Windows.Forms.Label();
+			this.label6 = new System.Windows.Forms.Label();
+			this.label7 = new System.Windows.Forms.Label();
+			this.label8 = new System.Windows.Forms.Label();
+			this.label9 = new System.Windows.Forms.Label();
+			this.label10 = new System.Windows.Forms.Label();
+			this.label11 = new System.Windows.Forms.Label();
+			this.label12 = new System.Windows.Forms.Label();
+			this.SuspendLayout();
+			// 
+			// label1
+			// 
+			this.label1.Location = new System.Drawing.Point(12, 18);
+			this.label1.Name = "label1";
+			this.label1.Size = new System.Drawing.Size(100, 23);
+			this.label1.TabIndex = 0;
+			this.label1.Text = "Nombre:";
+			// 
+			// label2
+			// 
+			this.label2.Location = new System.Drawing.Point(93, 18);
+			this.label2.Name = "label2";
+			this.label2.Size = new System.Drawing.Size(204, 23);
+			this.label2.TabIndex = 1;
+			this.label2.Text = "Proyecto Final ";
+			// 
+			// label3
+			// 
+			this.label3.Location = new System.Drawing.Point(12, 57);
+			this.label3.Name = "label3";
+			this.label3.Size = new System.Drawing.Size(100, 23);
+			this.label3.TabIndex = 2;
+			this.label3.Text = "Submodulo:  ";
+			// 
+			// label4
+			// 
+			this.label4.Location = new System.Drawing.Point(132, 57);
+			this.label4.Name = "label4";
+			this.label4.Size = new System.Drawing.Size(100, 23);
+			this.label4.TabIndex = 3;
+			this.label4.Text = "Tienda";
+			// 
+			// label5
+			// 
+			this.label5.Location = new System.Drawing.Point(13, 93);
+			this.label5.Name = "label5";
+			this.label5.Size = new System.Drawing.Size(100, 23);
+			this.label5.TabIndex = 4;
+			this.label5.Text = "Version: ";
+			// 
+			// label6
+			// 
+			this.label6.Location = new System.Drawing.Point(120, 93);
+			this.label6.Name = "label6";
+			this.label6.Size = new System.Drawing.Size(177, 23);
+			this.label6.TabIndex = 5;
+			this.label6.Text = "1.0";
+			// 
+			// label7
+			// 
+			this.label7.Location = new System.Drawing.Point(13, 243);
+			this.label7.Name = "label7";
+			this.label7.Size = new System.Drawing.Size(100, 23);
+			this.label7.TabIndex = 7;
+			this.label7.Text = "Integrantes:";
+			// 
+			// label8
+			// 
+			this.label8.Location = new System.Drawing.Point(13, 278);
+			this.label8.Name = "label8";
+			this.label8.Size = new System.Drawing.Size(219, 28);
+			this.label8.TabIndex = 8;
+			this.label8.Text = "Guzmá Gordillo Yareli Denise";
+			// 
+			// label9
+			// 
+			this.label9.Location = new System.Drawing.Point(13, 306);
+			this.label9.Name = "label9";
+			this.label9.Size = new System.Drawing.Size(219, 23);
+			this.label9.TabIndex = 9;
+			this.label9.Text = "Martínes  López Yiliana";
+			// 
+			// label10
+			// 
+			this.label10.Location = new System.Drawing.Point(13, 329);
+			this.label10.Name = "label10";
+			this.label10.Size = new System.Drawing.Size(196, 23);
+			this.label10.TabIndex = 10;
+			this.label10.Text = "Mexicano Hortado Noemi Guanalupe ";
+			// 
+			// label11
+			// 
+			this.label11.Location = new System.Drawing.Point(13, 352);
+			this.label11.Name = "label11";
+			this.label11.Size = new System.Drawing.Size(219, 23);
+			this.label11.TabIndex = 11;
+			this.label11.Text = "Rivera Zavala Carlos Daniel ";
+			// 
+			// label12
+			// 
+			this.label12.Location = new System.Drawing.Point(13, 133);
+			this.label12.Name = "label12";
+			this.label12.Size = new System.Drawing.Size(162, 23);
+			this.label12.TabIndex = 12;
+			this.label12.Text = "Intitusión: Cbtis 217";
+			// 
+			// AcercaDe
+			// 
+			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
+			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+			this.ClientSize = new System.Drawing.Size(640, 384);
+			this.Controls.Add(this.label12);
+			this.Controls.Add(this.label11);
+			this.Controls.Add(this.label10);
+			this.Controls.Add(this.label9);
+			this.Controls.Add(this.label8);
+			this.Controls.Add(this.label7);
+			this.Controls.Add(this.label6);
+			this.Controls.Add(this.label5);
+			this.Controls.Add(this.label4);
+			this.Controls.Add(this.label3);
+			this.Controls.Add(this.label2);
+			this.Controls.Add(this.label1);
+			this.Name = "AcercaDe";
+			this.Text = "AcercaDe";
+			this.ResumeLayout(false);
+		}
+		private System.Windows.Forms.Label label12;
+		private System.Windows.Forms.Label label11;
+		private System.Windows.Forms.Label label10;
+		private System.Windows.Forms.Label label9;
+		private System.Windows.Forms.Label label8;
+		private System.Windows.Forms.Label label7;
+		private System.Windows.Forms.Label label6;
+		private System.Windows.Forms.Label label5;
+		private System.Windows.Forms.Label label4;
+		private System.Windows.Forms.Label label3;
+		private System.Windows.Forms.Label label2;
+		private System.Windows.Forms.Label label1;
+	}
+}

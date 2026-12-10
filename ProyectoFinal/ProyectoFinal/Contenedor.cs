@@ -39,5 +39,11 @@ namespace ProyectoFinal
 			AcercaDe hijo = new AcercaDe();
 			hijo.Show();
 		}
+		
+		void TolGestionClick(object sender, EventArgs e)
+		{
+			Gestion f = new Gestion();
+			f.Show();
+		}
 	}
 }

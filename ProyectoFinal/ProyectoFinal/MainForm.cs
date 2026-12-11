@@ -8,6 +8,7 @@
   */
 using System;
 using System.Data;
+using System.IO;
 using System.Data.OleDb;
 using System.Drawing;
 using System.Windows.Forms;
@@ -16,7 +17,7 @@ namespace ProyectoFinal
 {
     public partial class MainForm : Form
     {
-        private string cadenaConexion = @"Provider=Microsoft.Jet.OLEDB.4.0;Data Source=C:\Users\andre\ProyectoFinal\ProyectoFinal.mdb;";
+        private string cadenaConexion =  @"Provider=Microsoft.Jet.OLEDB.4.0;Data Source=" + Path.Combine(Application.StartupPath, "ProyectoFinal.mdb") + ";";
 
         public MainForm()
         {

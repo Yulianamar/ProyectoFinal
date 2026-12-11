@@ -17,11 +17,16 @@ namespace ProyectoFinal
 {
     public partial class Gestion : Form
     {
-        private string cadenaConexion = @"Provider=Microsoft.Jet.OLEDB.4.0;Data Source=C:\Users\andre\ProyectoFinal\ProyectoFinal.mdb;";
+        string ruta;
+        string cadenaConexion;
 
         public Gestion()
         {
             InitializeComponent();
+
+            ruta = Path.Combine(Application.StartupPath, "ProyectoFinal.mdb");
+            cadenaConexion = @"Provider=Microsoft.Jet.OLEDB.4.0;Data Source=" + ruta + ";";
+
             CargarDatos();
         }
 

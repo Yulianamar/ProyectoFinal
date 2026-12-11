@@ -117,9 +117,9 @@ namespace ProyectoFinal
 			// 
 			// btnAgregar
 			// 
-			this.btnAgregar.Location = new System.Drawing.Point(406, 37);
+			this.btnAgregar.Location = new System.Drawing.Point(366, 23);
 			this.btnAgregar.Name = "btnAgregar";
-			this.btnAgregar.Size = new System.Drawing.Size(75, 23);
+			this.btnAgregar.Size = new System.Drawing.Size(82, 38);
 			this.btnAgregar.TabIndex = 8;
 			this.btnAgregar.Text = "Crear";
 			this.btnAgregar.UseVisualStyleBackColor = true;
@@ -127,9 +127,9 @@ namespace ProyectoFinal
 			// 
 			// btnModificar
 			// 
-			this.btnModificar.Location = new System.Drawing.Point(522, 39);
+			this.btnModificar.Location = new System.Drawing.Point(481, 23);
 			this.btnModificar.Name = "btnModificar";
-			this.btnModificar.Size = new System.Drawing.Size(75, 23);
+			this.btnModificar.Size = new System.Drawing.Size(84, 38);
 			this.btnModificar.TabIndex = 9;
 			this.btnModificar.Text = "Modificar";
 			this.btnModificar.UseVisualStyleBackColor = true;
@@ -137,9 +137,9 @@ namespace ProyectoFinal
 			// 
 			// btnEliminar
 			// 
-			this.btnEliminar.Location = new System.Drawing.Point(406, 112);
+			this.btnEliminar.Location = new System.Drawing.Point(366, 86);
 			this.btnEliminar.Name = "btnEliminar";
-			this.btnEliminar.Size = new System.Drawing.Size(75, 23);
+			this.btnEliminar.Size = new System.Drawing.Size(82, 39);
 			this.btnEliminar.TabIndex = 10;
 			this.btnEliminar.Text = "Eiminar";
 			this.btnEliminar.UseVisualStyleBackColor = true;
@@ -147,9 +147,9 @@ namespace ProyectoFinal
 			// 
 			// btnLimpiar
 			// 
-			this.btnLimpiar.Location = new System.Drawing.Point(509, 113);
+			this.btnLimpiar.Location = new System.Drawing.Point(481, 86);
 			this.btnLimpiar.Name = "btnLimpiar";
-			this.btnLimpiar.Size = new System.Drawing.Size(75, 23);
+			this.btnLimpiar.Size = new System.Drawing.Size(84, 39);
 			this.btnLimpiar.TabIndex = 11;
 			this.btnLimpiar.Text = "Limpiar";
 			this.btnLimpiar.UseVisualStyleBackColor = true;
@@ -160,7 +160,7 @@ namespace ProyectoFinal
 			this.dgvAlumnos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
 			this.dgvAlumnos.Location = new System.Drawing.Point(12, 178);
 			this.dgvAlumnos.Name = "dgvAlumnos";
-			this.dgvAlumnos.Size = new System.Drawing.Size(585, 150);
+			this.dgvAlumnos.Size = new System.Drawing.Size(601, 150);
 			this.dgvAlumnos.TabIndex = 12;
 			// 
 			// lblContraseña

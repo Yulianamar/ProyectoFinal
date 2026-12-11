@@ -85,9 +85,9 @@ namespace ProyectoFinal
 			this.label4.Location = new System.Drawing.Point(88, 37);
 			this.label4.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.label4.Name = "label4";
-			this.label4.Size = new System.Drawing.Size(67, 15);
+			this.label4.Size = new System.Drawing.Size(110, 15);
 			this.label4.TabIndex = 3;
-			this.label4.Text = "Tienda";
+			this.label4.Text = "Sistema de alumnos";
 			// 
 			// label5
 			// 
@@ -132,7 +132,7 @@ namespace ProyectoFinal
 			this.label9.Name = "label9";
 			this.label9.Size = new System.Drawing.Size(146, 15);
 			this.label9.TabIndex = 9;
-			this.label9.Text = "Martínes  López Yiliana";
+			this.label9.Text = "Martínes  López Yuliana";
 			// 
 			// label10
 			// 
@@ -141,7 +141,7 @@ namespace ProyectoFinal
 			this.label10.Name = "label10";
 			this.label10.Size = new System.Drawing.Size(131, 15);
 			this.label10.TabIndex = 10;
-			this.label10.Text = "Mexicano Hortado Noemi Guanalupe ";
+			this.label10.Text = "Mexicano Hurtado Noemi Guanalupe ";
 			// 
 			// label11
 			// 
@@ -159,7 +159,7 @@ namespace ProyectoFinal
 			this.label12.Name = "label12";
 			this.label12.Size = new System.Drawing.Size(108, 15);
 			this.label12.TabIndex = 12;
-			this.label12.Text = "Intitusión: Cbtis 217";
+			this.label12.Text = "Intitución: Cbtis 217";
 			// 
 			// pictureBox1
 			// 

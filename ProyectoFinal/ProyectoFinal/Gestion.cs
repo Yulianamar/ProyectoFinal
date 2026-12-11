@@ -1,4 +1,11 @@
-﻿
+﻿/*
+ * Creado por SharpDevelop.
+ * Usuario: guzma
+ * Fecha: 09/12/2026
+ * Hora: 06:07 p. m.
+ * 
+ * Para cambiar esta plantilla use Herramientas | Opciones | Codificación | Editar Encabezados Estándar
+ */
 using System;
 using System.Data;
 using System.Data.OleDb;
@@ -45,7 +52,7 @@ namespace ProyectoFinal
             if (string.IsNullOrWhiteSpace(txtID.Text))
             {
                 MessageBox.Show("Selecciona un registro de la tabla primero",
-                    "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            	                "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
@@ -104,19 +111,14 @@ namespace ProyectoFinal
             txtEspecialidad.Clear();
             txtContraseña.Clear();
 
-            txtID.ReadOnly = true;
             txtNombre.Focus();
         }
 
         void BtnLimpiarClick(object sender, EventArgs e)
         {
             LimpiarCampos();
+            CargarDatos();
         }
-		
-		void DgvAlumnosCellContentClick(object sender, DataGridViewCellEventArgs e)
-		{
-			
-		}
 		
 		void BtnAgregarClick(object sender, EventArgs e)
 		{
@@ -169,7 +171,7 @@ namespace ProyectoFinal
             }
 
             if (string.IsNullOrWhiteSpace(txtNombre.Text) ||
-                string.IsNullOrWhiteSpace(txtApellidos.Text) ||
+                string.IsNullOrEmpty(txtApellidos.Text) ||
                 string.IsNullOrWhiteSpace(txtEspecialidad.Text))
             {
                 MessageBox.Show("Completa todos los campos", "Aviso",
@@ -204,6 +206,28 @@ namespace ProyectoFinal
                 {
                     MessageBox.Show("Error al actualizar:\n" + ex.Message, "Error",
                         MessageBoxButtons.OK, MessageBoxIcon.Error);
+                }
+            }
+		}
+		
+		void BtnBuscarClick(object sender, EventArgs e)
+		{
+			using (OleDbConnection conn = new OleDbConnection(cadenaConexion))
+            {
+                try
+                {
+                    conn.Open();
+                    string query = "SELECT * FROM BaseDatos WHERE Id = " + txtID.Text + ";";
+                    OleDbDataAdapter da = new OleDbDataAdapter(query, conn);
+                    DataTable dt = new DataTable();
+
+                    da.Fill(dt);
+                    dgvAlumnos.DataSource = dt;
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show("Error en la conexion con la base de datos:\n" + ex.Message,
+                        "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
 		}

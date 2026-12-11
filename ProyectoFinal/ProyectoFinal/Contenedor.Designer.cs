@@ -54,7 +54,7 @@ namespace ProyectoFinal
 									this.tolSalir});
 			this.toolStrip1.Location = new System.Drawing.Point(0, 0);
 			this.toolStrip1.Name = "toolStrip1";
-			this.toolStrip1.Size = new System.Drawing.Size(411, 25);
+			this.toolStrip1.Size = new System.Drawing.Size(473, 25);
 			this.toolStrip1.TabIndex = 0;
 			this.toolStrip1.Text = "Salir ";
 			// 
@@ -98,7 +98,7 @@ namespace ProyectoFinal
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(411, 359);
+			this.ClientSize = new System.Drawing.Size(473, 359);
 			this.Controls.Add(this.toolStrip1);
 			this.IsMdiContainer = true;
 			this.Margin = new System.Windows.Forms.Padding(2);

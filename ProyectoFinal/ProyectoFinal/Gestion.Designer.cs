@@ -58,78 +58,87 @@ namespace ProyectoFinal
 			// 
 			// lblID
 			// 
-			this.lblID.Location = new System.Drawing.Point(12, 9);
+			this.lblID.Location = new System.Drawing.Point(16, 11);
+			this.lblID.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.lblID.Name = "lblID";
-			this.lblID.Size = new System.Drawing.Size(100, 23);
+			this.lblID.Size = new System.Drawing.Size(133, 28);
 			this.lblID.TabIndex = 0;
 			this.lblID.Text = "ID:";
 			// 
 			// lblNombre
 			// 
-			this.lblNombre.Location = new System.Drawing.Point(12, 32);
+			this.lblNombre.Location = new System.Drawing.Point(16, 39);
+			this.lblNombre.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.lblNombre.Name = "lblNombre";
-			this.lblNombre.Size = new System.Drawing.Size(100, 23);
+			this.lblNombre.Size = new System.Drawing.Size(133, 28);
 			this.lblNombre.TabIndex = 1;
 			this.lblNombre.Text = "Nombre:";
 			// 
 			// lblApellidos
 			// 
-			this.lblApellidos.Location = new System.Drawing.Point(12, 55);
+			this.lblApellidos.Location = new System.Drawing.Point(16, 68);
+			this.lblApellidos.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.lblApellidos.Name = "lblApellidos";
-			this.lblApellidos.Size = new System.Drawing.Size(100, 23);
+			this.lblApellidos.Size = new System.Drawing.Size(133, 28);
 			this.lblApellidos.TabIndex = 2;
 			this.lblApellidos.Text = "Apellidos:";
 			// 
 			// blEspecialidad
 			// 
-			this.blEspecialidad.Location = new System.Drawing.Point(12, 78);
+			this.blEspecialidad.Location = new System.Drawing.Point(16, 96);
+			this.blEspecialidad.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.blEspecialidad.Name = "blEspecialidad";
-			this.blEspecialidad.Size = new System.Drawing.Size(100, 23);
+			this.blEspecialidad.Size = new System.Drawing.Size(133, 28);
 			this.blEspecialidad.TabIndex = 3;
 			this.blEspecialidad.Text = "Especialidad:";
 			// 
 			// txtID
 			// 
 			this.txtID.BackColor = System.Drawing.Color.Silver;
-			this.txtID.Location = new System.Drawing.Point(165, 9);
+			this.txtID.Location = new System.Drawing.Point(157, 11);
+			this.txtID.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.txtID.Multiline = true;
 			this.txtID.Name = "txtID";
-			this.txtID.Size = new System.Drawing.Size(142, 23);
+			this.txtID.Size = new System.Drawing.Size(188, 27);
 			this.txtID.TabIndex = 4;
 			// 
 			// txtNombre
 			// 
 			this.txtNombre.BackColor = System.Drawing.Color.Silver;
-			this.txtNombre.Location = new System.Drawing.Point(165, 32);
+			this.txtNombre.Location = new System.Drawing.Point(157, 39);
+			this.txtNombre.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.txtNombre.Multiline = true;
 			this.txtNombre.Name = "txtNombre";
-			this.txtNombre.Size = new System.Drawing.Size(142, 23);
+			this.txtNombre.Size = new System.Drawing.Size(188, 27);
 			this.txtNombre.TabIndex = 5;
 			// 
 			// txtApellidos
 			// 
 			this.txtApellidos.BackColor = System.Drawing.Color.Silver;
-			this.txtApellidos.Location = new System.Drawing.Point(165, 55);
+			this.txtApellidos.Location = new System.Drawing.Point(157, 68);
+			this.txtApellidos.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.txtApellidos.Multiline = true;
 			this.txtApellidos.Name = "txtApellidos";
-			this.txtApellidos.Size = new System.Drawing.Size(142, 23);
+			this.txtApellidos.Size = new System.Drawing.Size(188, 27);
 			this.txtApellidos.TabIndex = 6;
 			// 
 			// txtEspecialidad
 			// 
 			this.txtEspecialidad.BackColor = System.Drawing.Color.Silver;
-			this.txtEspecialidad.Location = new System.Drawing.Point(165, 78);
+			this.txtEspecialidad.Location = new System.Drawing.Point(157, 96);
+			this.txtEspecialidad.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.txtEspecialidad.Multiline = true;
 			this.txtEspecialidad.Name = "txtEspecialidad";
-			this.txtEspecialidad.Size = new System.Drawing.Size(142, 23);
+			this.txtEspecialidad.Size = new System.Drawing.Size(188, 27);
 			this.txtEspecialidad.TabIndex = 7;
 			// 
 			// btnAgregar
 			// 
 			this.btnAgregar.BackColor = System.Drawing.Color.Silver;
-			this.btnAgregar.Location = new System.Drawing.Point(458, 9);
+			this.btnAgregar.Location = new System.Drawing.Point(521, 19);
+			this.btnAgregar.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.btnAgregar.Name = "btnAgregar";
-			this.btnAgregar.Size = new System.Drawing.Size(81, 46);
+			this.btnAgregar.Size = new System.Drawing.Size(108, 57);
 			this.btnAgregar.TabIndex = 8;
 			this.btnAgregar.Text = "Crear";
 			this.btnAgregar.UseVisualStyleBackColor = false;
@@ -138,9 +147,10 @@ namespace ProyectoFinal
 			// btnModificar
 			// 
 			this.btnModificar.BackColor = System.Drawing.Color.Silver;
-			this.btnModificar.Location = new System.Drawing.Point(357, 58);
+			this.btnModificar.Location = new System.Drawing.Point(381, 79);
+			this.btnModificar.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.btnModificar.Name = "btnModificar";
-			this.btnModificar.Size = new System.Drawing.Size(82, 48);
+			this.btnModificar.Size = new System.Drawing.Size(109, 59);
 			this.btnModificar.TabIndex = 9;
 			this.btnModificar.Text = "Modificar";
 			this.btnModificar.UseVisualStyleBackColor = false;
@@ -149,9 +159,10 @@ namespace ProyectoFinal
 			// btnEliminar
 			// 
 			this.btnEliminar.BackColor = System.Drawing.Color.Silver;
-			this.btnEliminar.Location = new System.Drawing.Point(406, 112);
+			this.btnEliminar.Location = new System.Drawing.Point(658, 50);
+			this.btnEliminar.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.btnEliminar.Name = "btnEliminar";
-			this.btnEliminar.Size = new System.Drawing.Size(86, 47);
+			this.btnEliminar.Size = new System.Drawing.Size(115, 58);
 			this.btnEliminar.TabIndex = 10;
 			this.btnEliminar.Text = "Eiminar";
 			this.btnEliminar.UseVisualStyleBackColor = false;
@@ -160,9 +171,10 @@ namespace ProyectoFinal
 			// btnLimpiar
 			// 
 			this.btnLimpiar.BackColor = System.Drawing.Color.Silver;
-			this.btnLimpiar.Location = new System.Drawing.Point(458, 58);
+			this.btnLimpiar.Location = new System.Drawing.Point(521, 79);
+			this.btnLimpiar.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.btnLimpiar.Name = "btnLimpiar";
-			this.btnLimpiar.Size = new System.Drawing.Size(81, 48);
+			this.btnLimpiar.Size = new System.Drawing.Size(108, 59);
 			this.btnLimpiar.TabIndex = 11;
 			this.btnLimpiar.Text = "Limpiar";
 			this.btnLimpiar.UseVisualStyleBackColor = false;
@@ -171,34 +183,38 @@ namespace ProyectoFinal
 			// dgvAlumnos
 			// 
 			this.dgvAlumnos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-			this.dgvAlumnos.Location = new System.Drawing.Point(12, 178);
+			this.dgvAlumnos.Location = new System.Drawing.Point(16, 173);
+			this.dgvAlumnos.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.dgvAlumnos.Name = "dgvAlumnos";
-			this.dgvAlumnos.Size = new System.Drawing.Size(568, 150);
+			this.dgvAlumnos.Size = new System.Drawing.Size(757, 231);
 			this.dgvAlumnos.TabIndex = 12;
 			// 
 			// lblContraseña
 			// 
-			this.lblContraseña.Location = new System.Drawing.Point(12, 101);
+			this.lblContraseña.Location = new System.Drawing.Point(16, 124);
+			this.lblContraseña.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.lblContraseña.Name = "lblContraseña";
-			this.lblContraseña.Size = new System.Drawing.Size(100, 23);
+			this.lblContraseña.Size = new System.Drawing.Size(133, 28);
 			this.lblContraseña.TabIndex = 13;
 			this.lblContraseña.Text = "Contraseña:";
 			// 
 			// txtContraseña
 			// 
 			this.txtContraseña.BackColor = System.Drawing.Color.Silver;
-			this.txtContraseña.Location = new System.Drawing.Point(165, 101);
+			this.txtContraseña.Location = new System.Drawing.Point(157, 124);
+			this.txtContraseña.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.txtContraseña.Multiline = true;
 			this.txtContraseña.Name = "txtContraseña";
-			this.txtContraseña.Size = new System.Drawing.Size(142, 23);
+			this.txtContraseña.Size = new System.Drawing.Size(188, 27);
 			this.txtContraseña.TabIndex = 14;
 			// 
 			// btnBuscar
 			// 
 			this.btnBuscar.BackColor = System.Drawing.Color.Silver;
-			this.btnBuscar.Location = new System.Drawing.Point(357, 9);
+			this.btnBuscar.Location = new System.Drawing.Point(381, 19);
+			this.btnBuscar.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.btnBuscar.Name = "btnBuscar";
-			this.btnBuscar.Size = new System.Drawing.Size(82, 46);
+			this.btnBuscar.Size = new System.Drawing.Size(109, 57);
 			this.btnBuscar.TabIndex = 15;
 			this.btnBuscar.Text = "Buscar";
 			this.btnBuscar.UseVisualStyleBackColor = false;
@@ -206,12 +222,12 @@ namespace ProyectoFinal
 			// 
 			// Gestion
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.BackColor = System.Drawing.Color.Silver;
 			this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
 			this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-			this.ClientSize = new System.Drawing.Size(594, 344);
+			this.ClientSize = new System.Drawing.Size(792, 423);
 			this.Controls.Add(this.btnBuscar);
 			this.Controls.Add(this.txtContraseña);
 			this.Controls.Add(this.lblContraseña);
@@ -228,6 +244,7 @@ namespace ProyectoFinal
 			this.Controls.Add(this.lblApellidos);
 			this.Controls.Add(this.lblNombre);
 			this.Controls.Add(this.lblID);
+			this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.Name = "Gestion";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
 			this.Text = "Gestion";

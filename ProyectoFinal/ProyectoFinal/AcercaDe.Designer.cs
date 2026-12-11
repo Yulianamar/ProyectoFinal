@@ -55,128 +55,129 @@ namespace ProyectoFinal
 			// 
 			// label1
 			// 
-			this.label1.Location = new System.Drawing.Point(8, 12);
-			this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+			this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label1.Location = new System.Drawing.Point(11, 15);
 			this.label1.Name = "label1";
-			this.label1.Size = new System.Drawing.Size(67, 15);
+			this.label1.Size = new System.Drawing.Size(196, 30);
 			this.label1.TabIndex = 0;
 			this.label1.Text = "Nombre:";
 			// 
 			// label2
 			// 
-			this.label2.Location = new System.Drawing.Point(62, 12);
-			this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+			this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label2.Location = new System.Drawing.Point(125, 22);
 			this.label2.Name = "label2";
-			this.label2.Size = new System.Drawing.Size(136, 15);
+			this.label2.Size = new System.Drawing.Size(223, 23);
 			this.label2.TabIndex = 1;
 			this.label2.Text = "Proyecto Final ";
 			// 
 			// label3
 			// 
-			this.label3.Location = new System.Drawing.Point(8, 37);
-			this.label3.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+			this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label3.Location = new System.Drawing.Point(11, 46);
 			this.label3.Name = "label3";
-			this.label3.Size = new System.Drawing.Size(67, 15);
+			this.label3.Size = new System.Drawing.Size(196, 30);
 			this.label3.TabIndex = 2;
 			this.label3.Text = "Submodulo:  ";
 			// 
 			// label4
 			// 
-			this.label4.Location = new System.Drawing.Point(88, 37);
-			this.label4.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+			this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label4.Location = new System.Drawing.Point(159, 53);
 			this.label4.Name = "label4";
-			this.label4.Size = new System.Drawing.Size(110, 15);
+			this.label4.Size = new System.Drawing.Size(189, 23);
 			this.label4.TabIndex = 3;
 			this.label4.Text = "Sistema de alumnos";
 			// 
 			// label5
 			// 
-			this.label5.Location = new System.Drawing.Point(9, 60);
-			this.label5.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+			this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label5.Location = new System.Drawing.Point(12, 74);
 			this.label5.Name = "label5";
-			this.label5.Size = new System.Drawing.Size(67, 15);
+			this.label5.Size = new System.Drawing.Size(196, 30);
 			this.label5.TabIndex = 4;
 			this.label5.Text = "Version: ";
 			// 
 			// label6
 			// 
-			this.label6.Location = new System.Drawing.Point(80, 60);
-			this.label6.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+			this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label6.Location = new System.Drawing.Point(149, 81);
 			this.label6.Name = "label6";
-			this.label6.Size = new System.Drawing.Size(118, 15);
+			this.label6.Size = new System.Drawing.Size(199, 23);
 			this.label6.TabIndex = 5;
 			this.label6.Text = "1.0";
 			// 
 			// label7
 			// 
-			this.label7.Location = new System.Drawing.Point(9, 158);
-			this.label7.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+			this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label7.Location = new System.Drawing.Point(12, 194);
 			this.label7.Name = "label7";
-			this.label7.Size = new System.Drawing.Size(67, 15);
+			this.label7.Size = new System.Drawing.Size(196, 30);
 			this.label7.TabIndex = 7;
 			this.label7.Text = "Integrantes:";
 			// 
 			// label8
 			// 
-			this.label8.Location = new System.Drawing.Point(9, 181);
-			this.label8.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+			this.label8.Font = new System.Drawing.Font("Perpetua", 10.8F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label8.Location = new System.Drawing.Point(12, 234);
 			this.label8.Name = "label8";
-			this.label8.Size = new System.Drawing.Size(146, 18);
+			this.label8.Size = new System.Drawing.Size(280, 22);
 			this.label8.TabIndex = 8;
 			this.label8.Text = "Guzmá Gordillo Yareli Denise";
 			// 
 			// label9
 			// 
-			this.label9.Location = new System.Drawing.Point(9, 199);
-			this.label9.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+			this.label9.Font = new System.Drawing.Font("Perpetua", 10.8F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label9.Location = new System.Drawing.Point(12, 256);
 			this.label9.Name = "label9";
-			this.label9.Size = new System.Drawing.Size(146, 15);
+			this.label9.Size = new System.Drawing.Size(280, 18);
 			this.label9.TabIndex = 9;
 			this.label9.Text = "Martínes  López Yuliana";
 			// 
 			// label10
 			// 
-			this.label10.Location = new System.Drawing.Point(9, 214);
-			this.label10.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+			this.label10.Font = new System.Drawing.Font("Perpetua", 10.8F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label10.Location = new System.Drawing.Point(12, 274);
 			this.label10.Name = "label10";
-			this.label10.Size = new System.Drawing.Size(131, 15);
+			this.label10.Size = new System.Drawing.Size(260, 18);
 			this.label10.TabIndex = 10;
 			this.label10.Text = "Mexicano Hurtado Noemi Guanalupe ";
 			// 
 			// label11
 			// 
-			this.label11.Location = new System.Drawing.Point(9, 229);
-			this.label11.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+			this.label11.Font = new System.Drawing.Font("Perpetua", 10.8F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label11.Location = new System.Drawing.Point(12, 293);
 			this.label11.Name = "label11";
-			this.label11.Size = new System.Drawing.Size(146, 15);
+			this.label11.Size = new System.Drawing.Size(280, 18);
 			this.label11.TabIndex = 11;
 			this.label11.Text = "Rivera Zavala Carlos Daniel ";
 			// 
 			// label12
 			// 
-			this.label12.Location = new System.Drawing.Point(9, 86);
-			this.label12.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+			this.label12.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label12.Location = new System.Drawing.Point(12, 106);
 			this.label12.Name = "label12";
-			this.label12.Size = new System.Drawing.Size(108, 15);
+			this.label12.Size = new System.Drawing.Size(251, 30);
 			this.label12.TabIndex = 12;
-			this.label12.Text = "Intitución: Cbtis 217";
+			this.label12.Text = "Intitución: CBTis 217";
 			// 
 			// pictureBox1
 			// 
 			this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-			this.pictureBox1.Location = new System.Drawing.Point(262, 93);
+			this.pictureBox1.Location = new System.Drawing.Point(270, 153);
+			this.pictureBox1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.pictureBox1.Name = "pictureBox1";
-			this.pictureBox1.Size = new System.Drawing.Size(259, 145);
+			this.pictureBox1.Size = new System.Drawing.Size(570, 307);
 			this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
 			this.pictureBox1.TabIndex = 13;
 			this.pictureBox1.TabStop = false;
 			// 
 			// AcercaDe
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(224)))), ((int)(((byte)(192)))));
-			this.ClientSize = new System.Drawing.Size(640, 384);
+			this.ClientSize = new System.Drawing.Size(853, 473);
 			this.Controls.Add(this.pictureBox1);
 			this.Controls.Add(this.label12);
 			this.Controls.Add(this.label11);
@@ -190,7 +191,7 @@ namespace ProyectoFinal
 			this.Controls.Add(this.label3);
 			this.Controls.Add(this.label2);
 			this.Controls.Add(this.label1);
-			this.Margin = new System.Windows.Forms.Padding(2);
+			this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
 			this.Name = "AcercaDe";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
 			this.Text = "AcercaDe";

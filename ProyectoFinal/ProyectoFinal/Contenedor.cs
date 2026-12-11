@@ -12,39 +12,51 @@ using System.Windows.Forms;
 
 namespace ProyectoFinal
 {
-	/// <summary>
-	/// Description of Contenedor.
-	/// </summary>
-	public partial class Contenedor : Form
-	{
-		public Contenedor()
-		{
-			//
-			// The InitializeComponent() call is required for Windows Forms designer support.
-			//
-			InitializeComponent();
-			
-			//
-			// TODO: Add constructor code after the InitializeComponent() call.
-			//
-		}
-		
-		void TolSalirClick(object sender, EventArgs e)
-		{
-			Application.Exit();
-		}
-		
-		void TolAcercaDeClick(object sender, EventArgs e)
-		{
-			AcercaDe hijo = new AcercaDe();
-			hijo.Show();
-		}
-		
-		void TolCerrarSesionClick(object sender, EventArgs e)
-		{
-			MainForm principal = new MainForm();
-			principal.Show();
-			this.Close();
-		}
-	}
+    /// <summary>
+    /// Description of Contenedor.
+    /// </summary>
+    public partial class Contenedor : Form
+    {
+        public Contenedor()
+        {
+            InitializeComponent();
+
+            this.IsMdiContainer = true;
+            this.WindowState = FormWindowState.Maximized;
+        }
+
+        void AbrirHijo(Form formulario)
+        {
+            foreach (Form hijo in this.MdiChildren)
+            {
+                if (hijo.GetType() == formulario.GetType())
+                {
+                    hijo.Activate();
+                    formulario.Dispose();
+                    return;
+                }
+            }
+
+            formulario.MdiParent = this;
+            formulario.StartPosition = FormStartPosition.CenterScreen;
+            formulario.Show();
+        }
+
+        void TolSalirClick(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+
+        void TolAcercaDeClick(object sender, EventArgs e)
+        {
+            AbrirHijo(new AcercaDe());
+        }
+
+        void TolCerrarSesionClick(object sender, EventArgs e)
+        {
+            MainForm principal = new MainForm();
+            principal.Show();
+            this.Close();
+        }
+    }
 }

@@ -101,8 +101,9 @@ namespace ProyectoFinal
 			this.ClientSize = new System.Drawing.Size(411, 359);
 			this.Controls.Add(this.toolStrip1);
 			this.IsMdiContainer = true;
-			this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+			this.Margin = new System.Windows.Forms.Padding(2);
 			this.Name = "Contenedor";
+			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
 			this.Text = "Contenedor";
 			this.toolStrip1.ResumeLayout(false);
 			this.toolStrip1.PerformLayout();
@@ -117,8 +118,7 @@ namespace ProyectoFinal
 		
 		void TolGestionClick(object sender, System.EventArgs e)
 		{
-			Gestion n = new Gestion();
-			n.Show();
+			AbrirHijo(new  Gestion());
 		}
 	}
 }

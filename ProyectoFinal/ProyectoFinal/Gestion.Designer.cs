@@ -51,12 +51,13 @@ namespace ProyectoFinal
 			this.dgvAlumnos = new System.Windows.Forms.DataGridView();
 			this.lblContraseña = new System.Windows.Forms.Label();
 			this.txtContraseña = new System.Windows.Forms.TextBox();
+			this.btnBuscar = new System.Windows.Forms.Button();
 			((System.ComponentModel.ISupportInitialize)(this.dgvAlumnos)).BeginInit();
 			this.SuspendLayout();
 			// 
 			// lblID
 			// 
-			this.lblID.Location = new System.Drawing.Point(23, 31);
+			this.lblID.Location = new System.Drawing.Point(12, 9);
 			this.lblID.Name = "lblID";
 			this.lblID.Size = new System.Drawing.Size(100, 23);
 			this.lblID.TabIndex = 0;
@@ -64,7 +65,7 @@ namespace ProyectoFinal
 			// 
 			// lblNombre
 			// 
-			this.lblNombre.Location = new System.Drawing.Point(23, 54);
+			this.lblNombre.Location = new System.Drawing.Point(12, 39);
 			this.lblNombre.Name = "lblNombre";
 			this.lblNombre.Size = new System.Drawing.Size(100, 23);
 			this.lblNombre.TabIndex = 1;
@@ -72,7 +73,7 @@ namespace ProyectoFinal
 			// 
 			// lblApellidos
 			// 
-			this.lblApellidos.Location = new System.Drawing.Point(23, 86);
+			this.lblApellidos.Location = new System.Drawing.Point(12, 68);
 			this.lblApellidos.Name = "lblApellidos";
 			this.lblApellidos.Size = new System.Drawing.Size(100, 23);
 			this.lblApellidos.TabIndex = 2;
@@ -80,7 +81,7 @@ namespace ProyectoFinal
 			// 
 			// blEspecialidad
 			// 
-			this.blEspecialidad.Location = new System.Drawing.Point(23, 109);
+			this.blEspecialidad.Location = new System.Drawing.Point(12, 101);
 			this.blEspecialidad.Name = "blEspecialidad";
 			this.blEspecialidad.Size = new System.Drawing.Size(100, 23);
 			this.blEspecialidad.TabIndex = 3;
@@ -88,28 +89,28 @@ namespace ProyectoFinal
 			// 
 			// txtID
 			// 
-			this.txtID.Location = new System.Drawing.Point(201, 39);
+			this.txtID.Location = new System.Drawing.Point(187, 9);
 			this.txtID.Name = "txtID";
 			this.txtID.Size = new System.Drawing.Size(100, 20);
 			this.txtID.TabIndex = 4;
 			// 
 			// txtNombre
 			// 
-			this.txtNombre.Location = new System.Drawing.Point(201, 65);
+			this.txtNombre.Location = new System.Drawing.Point(187, 42);
 			this.txtNombre.Name = "txtNombre";
 			this.txtNombre.Size = new System.Drawing.Size(100, 20);
 			this.txtNombre.TabIndex = 5;
 			// 
 			// txtApellidos
 			// 
-			this.txtApellidos.Location = new System.Drawing.Point(201, 89);
+			this.txtApellidos.Location = new System.Drawing.Point(187, 80);
 			this.txtApellidos.Name = "txtApellidos";
 			this.txtApellidos.Size = new System.Drawing.Size(100, 20);
 			this.txtApellidos.TabIndex = 6;
 			// 
 			// txtEspecialidad
 			// 
-			this.txtEspecialidad.Location = new System.Drawing.Point(201, 115);
+			this.txtEspecialidad.Location = new System.Drawing.Point(187, 106);
 			this.txtEspecialidad.Name = "txtEspecialidad";
 			this.txtEspecialidad.Size = new System.Drawing.Size(100, 20);
 			this.txtEspecialidad.TabIndex = 7;
@@ -120,7 +121,7 @@ namespace ProyectoFinal
 			this.btnAgregar.Name = "btnAgregar";
 			this.btnAgregar.Size = new System.Drawing.Size(75, 23);
 			this.btnAgregar.TabIndex = 8;
-			this.btnAgregar.Text = "Agregar";
+			this.btnAgregar.Text = "Crear";
 			this.btnAgregar.UseVisualStyleBackColor = true;
 			this.btnAgregar.Click += new System.EventHandler(this.BtnAgregarClick);
 			// 
@@ -161,11 +162,10 @@ namespace ProyectoFinal
 			this.dgvAlumnos.Name = "dgvAlumnos";
 			this.dgvAlumnos.Size = new System.Drawing.Size(585, 150);
 			this.dgvAlumnos.TabIndex = 12;
-			this.dgvAlumnos.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.DgvAlumnosCellContentClick);
 			// 
 			// lblContraseña
 			// 
-			this.lblContraseña.Location = new System.Drawing.Point(34, 143);
+			this.lblContraseña.Location = new System.Drawing.Point(12, 137);
 			this.lblContraseña.Name = "lblContraseña";
 			this.lblContraseña.Size = new System.Drawing.Size(100, 23);
 			this.lblContraseña.TabIndex = 13;
@@ -173,16 +173,27 @@ namespace ProyectoFinal
 			// 
 			// txtContraseña
 			// 
-			this.txtContraseña.Location = new System.Drawing.Point(201, 140);
+			this.txtContraseña.Location = new System.Drawing.Point(187, 137);
 			this.txtContraseña.Name = "txtContraseña";
 			this.txtContraseña.Size = new System.Drawing.Size(100, 20);
 			this.txtContraseña.TabIndex = 14;
+			// 
+			// btnBuscar
+			// 
+			this.btnBuscar.Location = new System.Drawing.Point(325, 77);
+			this.btnBuscar.Name = "btnBuscar";
+			this.btnBuscar.Size = new System.Drawing.Size(75, 23);
+			this.btnBuscar.TabIndex = 15;
+			this.btnBuscar.Text = "Buscar";
+			this.btnBuscar.UseVisualStyleBackColor = true;
+			this.btnBuscar.Click += new System.EventHandler(this.BtnBuscarClick);
 			// 
 			// Gestion
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.ClientSize = new System.Drawing.Size(625, 340);
+			this.Controls.Add(this.btnBuscar);
 			this.Controls.Add(this.txtContraseña);
 			this.Controls.Add(this.lblContraseña);
 			this.Controls.Add(this.dgvAlumnos);
@@ -199,11 +210,13 @@ namespace ProyectoFinal
 			this.Controls.Add(this.lblNombre);
 			this.Controls.Add(this.lblID);
 			this.Name = "Gestion";
+			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
 			this.Text = "Gestion";
 			((System.ComponentModel.ISupportInitialize)(this.dgvAlumnos)).EndInit();
 			this.ResumeLayout(false);
 			this.PerformLayout();
 		}
+		private System.Windows.Forms.Button btnBuscar;
 		private System.Windows.Forms.TextBox txtContraseña;
 		private System.Windows.Forms.Label lblContraseña;
 		private System.Windows.Forms.DataGridView dgvAlumnos;
